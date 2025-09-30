@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Coding with Java</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            /* slate-900 */
+            color: #cbd5e1;
+            /* slate-300 */
+        }
+
+        /* Gradient text effect */
+        .gradient-text {
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Code block styling */
+        pre {
+            background-color: #1e293b;
+            /* slate-800 */
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            color: #e2e8f0;
+            /* slate-200 */
+            overflow-x: auto;
+            border-left: 4px solid #38bdf8;
+            /* sky-500 */
+        }
+
+        /* Animation for elements fading in on scroll */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-element {
+            animation: fadeIn 0.7s ease-out forwards;
+            opacity: 0;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: #38bdf8;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-slate-900/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 border-b border-slate-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold gradient-text">CodeJourney</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#intro"
+                    class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Introduction</a>
+                <a href="#java" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Why Java?</a>
+                <a href="#examples"
+                    class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Examples</a>
+                <a href="#about" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">About Me</a>
+                <a href="#contact" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-20">
+
+        <!-- Hero Section -->
+        <section id="home" class="container mx-auto px-6 py-24 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">
+                Your First Step into the <span class="gradient-text">World of Code</span>
+            </h1>
+            <p class="mt-6 text-lg text-slate-400 max-w-2xl mx-auto">
+                Discover the fundamentals of programming and see how Java powers the applications you use every day.
+            </p>
+            <a href="#intro"
+                class="mt-8 inline-block bg-sky-500 text-white font-semibold px-8 py-3 rounded-lg shadow-lg hover:bg-sky-600 transform hover:-translate-y-1 transition-all duration-300">
+                Start Learning
+            </a>
+        </section>
+
+        <!-- Introduction to Coding Section -->
+        <section id="intro" class="py-20 bg-slate-800/50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-white">What is Coding?</h2>
+                    <p class="mt-2 text-slate-400">It's simpler than you think.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div
+                        class="bg-slate-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 animated-section">
+                        <h3 class="text-xl font-semibold text-sky-400">A Set of Instructions</h3>
+                        <p class="mt-4 text-slate-400">Coding is how we communicate with computers. We provide a set of
+                            instructions, and the computer executes them to perform a task.</p>
+                    </div>
+                    <div
+                        class="bg-slate-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 animated-section">
+                        <h3 class="text-xl font-semibold text-sky-400">Problem Solving</h3>
+                        <p class="mt-4 text-slate-400">At its core, coding is about breaking down a large problem into
+                            smaller, manageable steps and then writing code to solve each step.</p>
+                    </div>
+                    <div
+                        class="bg-slate-800 p-8 rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-300 animated-section">
+                        <h3 class="text-xl font-semibold text-sky-400">Building and Creating</h3>
+                        <p class="mt-4 text-slate-400">From websites and mobile apps to games and AI, coding is the
+                            creative process of building the software that shapes our world.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Java Section -->
+        <section id="java" class="py-20">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 animated-section">
+                    <h2 class="text-3xl font-bold text-white">Why Learn <span class="gradient-text">Java for
+                            Backend</span>?</h2>
+                    <p class="mt-4 text-slate-400">
+                        Java is a powerful, versatile, and highly sought-after programming language, especially for
+                        building the "backend" — the engine that powers applications behind the scenes.
+                    </p>
+                    <ul class="mt-6 space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-sky-400 mr-3 mt-1">&#10003;</span>
+                            <span class="text-slate-300"><strong>Platform Independent:</strong> Write code once and run
+                                it anywhere (WORA), from Windows to macOS to Linux.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-sky-400 mr-3 mt-1">&#10003;</span>
+                            <span class="text-slate-300"><strong>Robust & Secure:</strong> Its strong memory management
+                                and security features make it ideal for large-scale, enterprise applications.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-sky-400 mr-3 mt-1">&#10003;</span>
+                            <span class="text-slate-300"><strong>Huge Ecosystem:</strong> Access to countless libraries
+                                and frameworks (like Spring) that simplify and speed up development.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 animated-section">
+                    <div class="bg-slate-800 p-6 rounded-lg shadow-2xl">
+                        <pre><code><span class="text-purple-400">public class</span> <span class="text-green-400">MyWebApp</span> {
+    <span class="text-purple-400">public static void</span> <span class="text-yellow-400">main</span>(<span class="text-blue-400">String</span>[] args) {
+        <span class="text-blue-400">System</span>.out.println(<span class="text-orange-400">"Welcome to the server!"</span>);
+        
+        <span class="text-gray-500">// Start the web server...</span>
+        <span class="text-gray-500">// Handle user requests...</span>
+        <span class="text-gray-500">// Connect to the database...</span>
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Code Examples Section -->
+        <section id="examples" class="py-20 bg-slate-800/50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-white">Code in Action</h2>
+                    <p class="mt-2 text-slate-400">Explore some basic examples and understand the logic behind them.</p>
+                </div>
+
+                <!-- Example Card 1: Java -->
+                <div class="bg-slate-800 rounded-xl shadow-lg p-8 mb-8 animated-section code-example">
+                    <h3 class="text-2xl font-semibold text-sky-400 mb-4">1. Hello, World! (Java)</h3>
+                    <div class="flex border-b border-slate-700 mb-4">
+                        <button
+                            class="tab-btn active px-4 py-2 font-medium text-white border-b-2 border-sky-500">Code</button>
+                        <button class="tab-btn px-4 py-2 font-medium text-slate-400">Logic</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="pane">
+                            <pre><code><span class="text-purple-400">public class</span> <span class="text-green-400">HelloWorld</span> {
+    <span class="text-purple-400">public static void</span> <span class="text-yellow-400">main</span>(<span class="text-blue-400">String</span>[] args) {
+        <span class="text-gray-500">// This line prints the text to the console.</span>
+        <span class="text-blue-400">System</span>.out.println(<span class="text-orange-400">"Hello, World!"</span>);
+    }
+}</code></pre>
+                        </div>
+                        <div class="pane hidden text-slate-300 space-y-3">
+                            <p><strong class="text-white">`public class HelloWorld`</strong>: Defines a class, which is
+                                a blueprint for objects in Java. All Java code lives inside classes.</p>
+                            <p><strong class="text-white">`public static void main(...)`</strong>: This is the entry
+                                point of the program. When you run this file, the code inside this `main` method is the
+                                first thing to be executed.</p>
+                            <p><strong class="text-white">`System.out.println(...)`</strong>: A built-in Java command to
+                                print a line of text to the console or terminal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 2: Python -->
+                <div class="bg-slate-800 rounded-xl shadow-lg p-8 mb-8 animated-section code-example">
+                    <h3 class="text-2xl font-semibold text-green-400 mb-4">2. Check Even or Odd (Python)</h3>
+                    <div class="flex border-b border-slate-700 mb-4">
+                        <button
+                            class="tab-btn active px-4 py-2 font-medium text-white border-b-2 border-green-500">Code</button>
+                        <button class="tab-btn px-4 py-2 font-medium text-slate-400">Logic</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="pane">
+                            <pre class="border-l-green-500"><code><span class="text-purple-400">num</span> = <span class="text-orange-400">10</span>
+<span class="text-blue-400">if</span> (num % <span class="text-orange-400">2</span>) == <span class="text-orange-400">0</span>:
+    <span class="text-yellow-400">print</span>(<span class="text-orange-400">f"{num} is Even"</span>)
+<span class="text-blue-400">else</span>:
+    <span class="text-yellow-400">print</span>(<span class="text-orange-400">f"{num} is Odd"</span>)</code></pre>
+                        </div>
+                        <div class="pane hidden text-slate-300 space-y-3">
+                            <p>Python is known for its clean and readable syntax. This example shows a simple
+                                conditional check.</p>
+                            <p><strong class="text-white">`num = 10`</strong>: In Python, you don't need to declare a
+                                variable's type. It's determined automatically.</p>
+                            <p><strong class="text-white">`if (num % 2) == 0:`</strong>: This is the condition. The `%`
+                                (modulo) operator gives the remainder of a division. If a number divided by 2 has no
+                                remainder, it's even.</p>
+                            <p><strong class="text-white">`print(...)`</strong>: Python's simple and direct function for
+                                outputting text.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Example Card 3: C -->
+                <div class="bg-slate-800 rounded-xl shadow-lg p-8 mb-8 animated-section code-example">
+                    <h3 class="text-2xl font-semibold text-indigo-400 mb-4">3. Calculate Factorial (C)</h3>
+                    <div class="flex border-b border-slate-700 mb-4">
+                        <button
+                            class="tab-btn active px-4 py-2 font-medium text-white border-b-2 border-indigo-500">Code</button>
+                        <button class="tab-btn px-4 py-2 font-medium text-slate-400">Logic</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="pane">
+                            <pre class="border-l-indigo-500"><code><span class="text-gray-500">#include &lt;stdio.h&gt;</span>
+
+<span class="text-purple-400">int</span> <span class="text-yellow-400">main</span>() {
+    <span class="text-purple-400">int</span> n = 5, i;
+    <span class="text-purple-400">unsigned long long</span> fact = 1;
+
+    <span class="text-blue-400">for</span> (i = 1; i <= n; ++i) {
+        fact *= i;
+    }
+    <span class="text-yellow-400">printf</span>(<span class="text-orange-400">"Factorial of %d = %llu"</span>, n, fact);
+    <span class="text-blue-400">return</span> <span class="text-orange-400">0</span>;
+}</code></pre>
+                        </div>
+                        <div class="pane hidden text-slate-300 space-y-3">
+                            <p>C is a powerful low-level language that influences many others, including Java. This
+                                example shows a loop.</p>
+                            <p><strong class="text-white">`#include &lt;stdio.h&gt;`</strong>: This includes the
+                                "standard input/output" library, which gives us access to functions like `printf`.</p>
+                            <p><strong class="text-white">`for (i = 1; i <= n; ++i)`</strong>: A `for` loop is used to
+                                        repeat a block of code. This loop starts with `i` as 1, continues as long as `i`
+                                        is less than or equal to `n`, and increments `i` by one after each repetition.
+                            </p>
+                            <p><strong class="text-white">`printf(...)`</strong>: The function in C used to print
+                                formatted text to the console.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <div class="animated-section">
+
+
+                    <h2 class="text-3xl font-bold text-white">Hi, I'm <span class="gradient-text">Lokesh</span></h2>
+                    <p class="mt-4 text-slate-400 max-w-2xl mx-auto">
+                        Welcome to my mini-project! I created this page to provide a simple and clean introduction to
+                        the world of programming. My goal is to break down complex topics into easy-to-understand
+                        concepts for anyone curious about coding in future this will be expanded.|
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-slate-800/50">
+            <div class="container mx-auto px-6 text-center">
+                <div class="animated-section">
+                    <h2 class="text-3xl font-bold text-white mb-6">Get In Touch</h2>
+                    <div class="flex justify-center items-center space-x-8">
+                        <a href="mailto:lokesh92007@gmail.com"
+                            class="text-slate-300 hover:text-sky-400 transition-colors duration-300 flex items-center space-x-2">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span class="text-lg">lokesh92007@gmail.com</span>
+                        </a>
+                        <a href="https://www.instagram.com/_.lokesh.97?igsh=cGVnMzdlM2w2NGFn" target="_blank"
+                            rel="noopener noreferrer"
+                            class="text-slate-300 hover:text-sky-400 transition-colors duration-300 flex items-center space-x-2">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span class="text-lg">_.lokesh.97</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800">
+        <div class="container mx-auto px-6 py-6 text-center text-slate-500">
+            <p class="text-lg font-semibold gradient-text">nandri nanbargaleyyyy</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script for Tab functionality in code examples
+        const codeExamples = document.querySelectorAll('.code-example');
+
+        codeExamples.forEach(example => {
+            const tabs = example.querySelectorAll('.tab-btn');
+            const panes = example.querySelectorAll('.pane');
+
+            tabs.forEach((tab, index) => {
+                tab.addEventListener('click', () => {
+                    // Update tab styles
+                    tabs.forEach(t => {
+                        t.classList.remove('active', 'text-white', 'border-sky-500', 'border-green-500', 'border-indigo-500');
+                        t.classList.add('text-slate-400');
+                    });
+                    tab.classList.add('active', 'text-white');
+                    if (tab.closest('.code-example').querySelector('h3').textContent.includes('Java')) tab.classList.add('border-sky-500');
+                    if (tab.closest('.code-example').querySelector('h3').textContent.includes('Python')) tab.classList.add('border-green-500');
+                    if (tab.closest('.code-example').querySelector('h3').textContent.includes('C')) tab.classList.add('border-indigo-500');
+
+
+                    tab.classList.remove('text-slate-400');
+
+                    // Show/hide panes
+                    panes.forEach((pane, paneIndex) => {
+                        if (paneIndex === index) {
+                            pane.style.display = 'block';
+                            pane.classList.remove('hidden');
+                        } else {
+                            pane.style.display = 'none';
+                            pane.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+
+        // Script for on-scroll animations
+        const animatedSections = document.querySelectorAll('.animated-section');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-element');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        animatedSections.forEach(section => {
+            observer.observe(section);
+        });
+
+    </script>
+
+</body>
+
+</html>
